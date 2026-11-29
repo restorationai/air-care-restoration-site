@@ -85,3 +85,16 @@ We may update these terms periodically. Continued use of the site after changes 
 Air Care Restoration is committed to making this website usable by everyone, including people who rely on assistive technologies. We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.1 at the AA conformance level. The site is built to be compatible with screen readers and keyboard navigation, and we review content regularly with accessibility in mind.
 
 If you encounter a barrier, a page that is difficult to read, a form that doesn't work with your assistive technology, or any other accessibility issue, please let us know. Contact us at info@aircarerestoration.com or call (325) 339-8723. We will work to address reported issues within a reasonable timeframe. If you need information from this site in an alternative format in the meantime, we are happy to help you directly.
+
+## SMS / Text Messaging Terms
+
+Air Care Restoration runs a customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** Air Care Restoration customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (325) 339-8723 or email info@aircarerestoration.com.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).
