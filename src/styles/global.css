@@ -78,9 +78,12 @@
   .section-first { @apply py-24 border-t-0; }
 
   /* Eyebrow labels carry the orange accent now (Sarha 2026-08-21: work the
-     orange in more through accents and small labels) — was navy primary-700. */
+     orange in more through accents and small labels) — was navy primary-700.
+     Text rung #c04f00 = the logo orange #ff6901 darkened (same hue) until the
+     12px label clears WCAG AA 4.5:1 on white and gray-50 (raw #ff6901 read
+     2.76:1; rendered_check 11-29). The orange FILLS stay #ff6901. */
   .eyebrow {
-    @apply text-xs font-black uppercase tracking-widest text-accent mb-4;
+    @apply text-xs font-black uppercase tracking-widest text-[#c04f00] mb-4;
   }
 
   /* Section titles — the cleaner, still-bold treatment (Sarha + Jennifer,
