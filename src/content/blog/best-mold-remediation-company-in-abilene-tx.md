@@ -54,7 +54,7 @@ ServiceMaster by A-Town/Hi-Tech - Abilene, a water damage restoration service at
 
 | Company | Google Rating | Reviews | 24/7 Emergency | IICRC Certified |
 |---|---|---|---|---|
-| Air Care Restoration | 5.0 | 22 | Yes | Yes |
+| Air Care Restoration | 5.0 | 23 | Yes | Yes |
 | Pure Shield Mold Remediation | 5.0 | 2 | Not listed | Not listed |
 | SERVPRO of Abilene | 4.7 | 111 | Not listed | Not listed |
 | PuroClean of Abilene | 5.0 | 3 | Not listed | Not listed |

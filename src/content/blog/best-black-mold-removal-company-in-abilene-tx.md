@@ -56,7 +56,7 @@ BELFOR Property Restoration is a large, multi-market disaster restoration compan
 
 | Company | Google Rating | Reviews | 24/7 Emergency | IICRC Certified |
 |---|---|---|---|---|
-| Air Care Restoration | 5.0 | 22 | Yes | Yes |
+| Air Care Restoration | 5.0 | 23 | Yes | Yes |
 | ServPro of Abilene | 4.5 | 118 | Not listed | Not listed |
 | Rainbow International of Abilene | 4.6 | 52 | Not listed | Not listed |
 | Paul Davis Restoration of Abilene | 4.4 | 76 | Not listed | Not listed |

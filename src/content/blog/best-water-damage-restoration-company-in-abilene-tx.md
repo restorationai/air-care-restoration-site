@@ -31,7 +31,7 @@ Here is how all five companies compare:
 
 | Company | Google Rating | Reviews | 24/7 Emergency | IICRC Certified |
 |---|---|---|---|---|
-| Air Care Restoration | 5.0 | 22 | Yes | Yes (IICRC Certified Firm, WRT) |
+| Air Care Restoration | 5.0 | 23 | Yes | Yes (IICRC Certified Firm, WRT) |
 | ServiceMaster by A-Town/Hi-Tech - Abilene | 4.8 | 111 | Not listed | Not listed |
 | SERVPRO of Abilene | 4.7 | 94 | Not listed | Not listed |
 | PuroClean of Abilene | 5.0 | 3 | Not listed | Not listed |
