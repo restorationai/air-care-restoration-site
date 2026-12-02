@@ -19,11 +19,11 @@ When water soaks through your drywall, smoke smell won't leave a room, or mold s
 
 ## Services we handle
 
-**Water damage restoration**, Whether a pipe burst overnight or a slow leak has been hiding behind your cabinets for weeks, standing water moves fast. It wicks into wall cavities, saturates subfloors, and creates the humidity mold needs within 24 to 48 hours. We extract, dry, and document everything.
+**Water damage restoration**, Whether a pipe burst overnight or a slow leak has been hiding behind your cabinets for weeks, standing water moves fast. It wicks into wall cavities, saturates subfloors, and creates the humidity mold needs within 24 to 48 hours. Our [water damage restoration services](/services/water-damage-restoration/) extract, dry, and document everything.
 
-**Fire and smoke restoration**, Smoke residue is acidic and keeps damaging surfaces long after the flames are out. The soot you can see is only part of the problem; odor-carrying particles settle into HVAC systems, insulation, and soft materials throughout the structure. We work through the full scope, from initial board-up and debris removal to deodorization and finish repairs.
+**Fire and smoke restoration**, Smoke residue is acidic and keeps damaging surfaces long after the flames are out. The soot you can see is only part of the problem; odor-carrying particles settle into HVAC systems, insulation, and soft materials throughout the structure. Our [fire damage restoration services](/services/fire-damage-restoration/) work through the full scope, from initial board-up and debris removal to deodorization and finish repairs.
 
-**Mold remediation**, West Texas humidity spikes during storm season, and older Abilene homes with pier-and-beam foundations or aging plumbing are particularly vulnerable to moisture intrusion that never fully dries. We locate the source, contain the affected area, and remove mold-compromised materials following the remediation protocol established by the independent licensed Mold Assessment Consultant. Post-remediation verification is completed by that independent consultant.
+**[Mold remediation services](/services/mold-remediation/)**, West Texas humidity spikes during storm season, and older Abilene homes with pier-and-beam foundations or aging plumbing are particularly vulnerable to moisture intrusion that never fully dries. We locate the source, contain the affected area, and remove mold-compromised materials following the remediation protocol established by the independent licensed Mold Assessment Consultant. Post-remediation verification is completed by that independent consultant.
 
 **Reconstruction**, Restoration doesn't end when the damaged material comes out. We handle the rebuild, drywall, flooring, cabinetry, painting, so you're working with one company from first call to finished room, not coordinating between a mitigation crew and a separate contractor.
 
