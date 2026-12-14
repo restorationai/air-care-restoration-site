@@ -71,7 +71,7 @@ export const brand = {
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
   ga4MeasurementId: "G-FW5QLBCH24",
   clarityProjectId: "zkszpvaxr0",
-  logoUrl: "/images/logo.png",
+  logoUrl: "/images/logo.png?v=20261214",
   licenseNumbers: ["MRC2262"] as string[],
   licenseAuthority: "Texas Department of Licensing and Regulation",
   // State license-verification page — the footer links the license number here.
