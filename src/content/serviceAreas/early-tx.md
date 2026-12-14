@@ -1,8 +1,8 @@
 ---
 archetype: "service-area"
-title: "Restoration Services in Early, TX | Air Care Restoration"
+title: "Early, TX Restoration & Storm Damage Repair | Air Care"
 h1: "Restoration Services in Early"
-meta_description: "Serving Early, TX with 24/7 water, fire, mold, and storm damage restoration. IICRC-certified team. Call (325) 339-8723."
+meta_description: "Restoration company serving Early, TX: storm, water, fire and mold damage repair, 24/7 emergency service. IICRC-certified firm. Call (325) 339-8723."
 primary_keyword: "restoration services early"
 secondary_keywords: ["early restoration company", "damage restoration early", "early disaster restoration"]
 search_intent: "local_commercial"

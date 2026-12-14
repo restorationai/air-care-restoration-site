@@ -1,8 +1,8 @@
 ---
 archetype: "blog-post"
-title: "Best Fire Damage Restoration Company in Abilene, TX: How to Choose the Right One"
+title: "How to Choose a Fire Damage Restoration Company in Abilene"
 h1: "Best Fire Damage Restoration Company in Abilene, TX: How to Choose the Right One"
-meta_description: "Looking for the best fire damage restoration company in Abilene, TX? Here's what a full job should include, what to ask before signing, and the red flags that mean walk away."
+meta_description: "What a full fire damage restoration job in Abilene, TX should include, the questions to ask before you sign, and the red flags that mean walk away."
 primary_keyword: "best fire damage restoration company in Abilene, TX"
 secondary_keywords: ["what a full fire restoration job includes (soot, smoke, odor, rebuild)", "questions to ask before you sign", "why smoke odor needs more than cleaning", "working with your insurance adjuster", "red flags: upfront payment demands, no written scope"]
 search_intent: "transactional"

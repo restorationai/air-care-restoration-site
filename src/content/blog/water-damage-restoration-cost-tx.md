@@ -1,6 +1,6 @@
 ---
 archetype: "blog-post"
-title: "How Much Does Water Damage Restoration Cost in TX? (2026)"
+title: "Water Damage Restoration Cost in Texas: 2026 Price Guide"
 h1: "How Much Does Water Damage Restoration Cost in TX? (2026)"
 meta_description: "Water damage restoration in Texas typically costs $1,500 to $8,000 depending on the category of water and square footage affected. Here's what Abilene homeowners actually pay in 2026."
 primary_keyword: "water damage restoration cost TX"
