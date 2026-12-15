@@ -739,6 +739,14 @@
   "modified": "2026-12-14",
   "published": "2026-08-14"
  },
+ "/service-areas/carbon-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/carbon-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/cisco-tx/": {
   "modified": "2026-12-14",
   "published": "2026-10-04"
@@ -1215,6 +1223,14 @@
   "modified": "2026-12-14",
   "published": "2026-08-14"
  },
+ "/service-areas/gorman-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/gorman-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/hamlin-tx/": {
   "modified": "2026-12-14",
   "published": "2026-10-03"
@@ -1443,6 +1459,22 @@
   "modified": "2026-12-14",
   "published": "2026-08-14"
  },
+ "/service-areas/miles-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/miles-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/o-brien-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/o-brien-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/paint-rock-tx/": {
   "modified": "2026-12-14",
   "published": "2026-08-14"
@@ -1570,6 +1602,22 @@
  "/service-areas/potosi-tx/water-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-09-23"
+ },
+ "/service-areas/ranger-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/ranger-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/rising-star-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/rising-star-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/robert-lee-tx/": {
   "modified": "2026-12-14",
@@ -1699,6 +1747,22 @@
   "modified": "2026-12-14",
   "published": "2026-08-14"
  },
+ "/service-areas/rochester-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/rochester-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/roscoe-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/roscoe-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/rotan-tx/": {
   "modified": "2026-12-14",
   "published": "2026-08-14"
@@ -1762,6 +1826,14 @@
  "/service-areas/rotan-tx/water-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-08-14"
+ },
+ "/service-areas/rule-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/rule-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/san-angelo-tx/": {
   "modified": "2026-12-14",
@@ -2162,6 +2234,14 @@
  "/service-areas/tye-tx/water-damage-restoration/": {
   "modified": "2026-12-14",
   "published": "2026-08-14"
+ },
+ "/service-areas/weinert-tx/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/weinert-tx/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/wingate-tx/": {
   "modified": "2026-12-14",
