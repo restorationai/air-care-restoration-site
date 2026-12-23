@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "b977cc4d5ba642254b217b10bfdd47712826e104b320dd8ff064420e6cbc140f",
+  "subject": "Black pickup truck with company logo towing cargo trailer",
+  "box": [
+    0.1417,
+    0.43,
+    0.8583,
+    0.79
+  ],
+  "fits": true,
+  "whole": true,
+  "aspect": 1.35,
+  "rect": [
+    307,
+    0,
+    1344,
+    768
+  ],
+  "keep_top": 0.8
+}
