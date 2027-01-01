@@ -89,4 +89,4 @@ For related guidance on what to do immediately after water enters a building, se
 
 **About Air Care Restoration**
 
-Air Care Restoration is an IICRC-certified firm (WRT, FSRT) based in Abilene, TX (license MRC2262), serving commercial and residential properties across the Big Country. Their services include storm damage restoration, emergency board-up and tarping, water damage restoration, fire damage restoration, mold remediation, and general contracting. Available 24/7 at (325) 339-8723.
+Air Care Restoration is an IICRC-certified firm (WRT, FSRT) based in Abilene, TX (license MRC2262), serving commercial and residential properties across the Big Country. Their services include [storm damage restoration services](/services/storm-damage-restoration/), emergency board-up and tarping, water damage restoration, fire damage restoration, mold remediation, and general contracting. Available 24/7 at (325) 339-8723.

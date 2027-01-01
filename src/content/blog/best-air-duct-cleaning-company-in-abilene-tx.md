@@ -28,7 +28,7 @@ If you just got a mailer promising "whole-house duct cleaning, $99" or you notic
 
 The best choice is a company that can show you licensing, a specific cleaning method, and a written scope before you sign anything. In West Texas dust conditions, ducts accumulate fast, so the method matters as much as the price.
 
-Look for three things specifically: a company that discloses what equipment they use (a rotary brush system paired with a HEPA-filtered vacuum, not a shop-vac on a hose), a company that's licensed and insured and will tell you so without hedging, and a company that will walk your system with you, not just quote over the phone. [Air Care Restoration](/services/air-duct-cleaning/) is an IICRC Certified Firm and holds Texas Mold Remediation Contractor License MRC2262 through the [Texas Department of Licensing and Regulation](https://www.tdlr.texas.gov/LicenseSearch/), where any Abilene homeowner can verify a contractor's license status directly before hiring.
+Look for three things specifically: a company that discloses what equipment they use (a rotary brush system paired with a HEPA-filtered vacuum, not a shop-vac on a hose), a company that's licensed and insured and will tell you so without hedging, and a company that will walk your system with you, not just quote over the phone. Air Care Restoration, which offers [air duct cleaning in Abilene](/services/air-duct-cleaning/), is an IICRC Certified Firm and holds Texas Mold Remediation Contractor License MRC2262 through the [Texas Department of Licensing and Regulation](https://www.tdlr.texas.gov/LicenseSearch/), where any Abilene homeowner can verify a contractor's license status directly before hiring.
 
 ## What does NADCA certification actually mean?
 

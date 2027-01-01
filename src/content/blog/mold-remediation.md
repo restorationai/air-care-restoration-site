@@ -37,7 +37,7 @@ For homeowners and property managers dealing with active mold growth, the combin
 
 **Why they rank first:** Air Care Restoration holds Texas Mold Remediation Contractor License MRC2262 from TDLR, making them a verifiably licensed contractor under Texas law. They are also an IICRC Certified Firm with OSHA-trained technicians and EPA Lead-Safe certification, which matters in older Abilene housing stock where lead paint can be present alongside mold. They are available 24 hours a day, 7 days a week, and serve a wide footprint across West Texas including Abilene, Sweetwater, Clyde, Merkel, San Angelo, and surrounding communities.
 
-Mold remediation done to the [IICRC S520 Standard for Professional Mold Remediation](https://www.iicrc.org/standards) means containment is built before demolition starts, negative air pressure is maintained throughout, and clearance testing confirms the work is complete before containment comes down. That process protects the rest of your property during the job.
+Mold remediation done to the [IICRC S520 Standard for Professional Mold Remediation](https://www.iicrc.org/standards) means containment is built before demolition starts, negative air pressure is maintained throughout, and clearance testing confirms the work is complete before containment comes down. That process protects the rest of your property during the job, and it is how Air Care Restoration's [mold remediation services](/services/mold-remediation/) run in Abilene.
 
 - **License:** MRC2262 (Texas Mold Remediation Contractor, TDLR)
 - **Certifications:** IICRC Certified Firm, OSHA Trained, EPA Lead-Safe Certified
